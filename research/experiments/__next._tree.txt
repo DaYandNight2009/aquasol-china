@@ -1,7 +1,7 @@
-:HL["/aquasol-china/_next/static/chunks/41i8lb0h5gtiy.css","style"]
+:HL["/aquasol-china/_next/static/chunks/3-8whwju32i3o.css","style"]
 :HL["/aquasol-china/_next/static/media/6873f4f49904bdbd-s.p.2adce56gso3ku.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/aquasol-china/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"experiments","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"research","h":96,"c":"$Q2"}]]
-0:{"b":"e3v-heHmpDyQRzjGj8o3_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1qhTh3QDxXbDcszrfNUkc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
