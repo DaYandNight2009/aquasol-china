@@ -2,4 +2,4 @@
 
 Public website mirror for Conrad Challenge China.
 
-Source snapshot: 485b8715ed25ca24259ba2dfb26b842691c5c859.
+Source snapshot: 5e27130d15fb79ae79e0a664c0057180f8c00853.
